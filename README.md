@@ -1,3 +1,16 @@
+> **Note:** This is a fork in semi-development. It includes additional functionality (see [Local automatic search tags](#local-automatic-search-tags)) beyond the original project, but there may be slight bugs that occur. Use at your own risk.
+
+> 🔞 **NSFW Content Warning:** This repository contains sticker packs with explicit/NSFW content. If you plan to review this repo or deploy its web page, be aware that some packs include adult imagery.
+>
+> To remove all bundled packs before adding your own:
+>
+> ```sh
+> rm -rf web/packs/*.json web/packs/thumbnails
+> echo '{"packs": [], "homeserver_url": "https://your-homeserver.example.com"}' > web/packs/index.json
+> ```
+>
+> Then create your own packs as described in the [wiki](https://github.com/maunium/stickerpicker/wiki/Creating-packs) and list them in `web/packs/index.json`.
+
 # No longer maintained
 [MSC2545](https://github.com/matrix-org/matrix-spec-proposals/pull/2545) has
 been accepted into the Matrix spec and most clients already implemented it long
